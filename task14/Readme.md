@@ -1,4 +1,4 @@
-# Task 14 - Loops
+# Task 14 - Loops 
 
 Does a bunch of number operations on 153 (and n=5 for the sum/table
 ones) using for loops and a while loop:
