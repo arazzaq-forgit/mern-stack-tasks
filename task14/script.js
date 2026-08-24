@@ -7,7 +7,7 @@ for (let i = 1; i <= n; i++) {
   sum += i;
 }
 
-// table of n
+// table of n 
 let table = "";
 for (let i = 1; i <= 10; i++) {
   table += n + " x " + i + " = " + (n * i) + "\n";
